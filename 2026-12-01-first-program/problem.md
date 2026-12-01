@@ -37,4 +37,7 @@ a % b: 1
 
 ## When you finish
 
-Send me your `solution.py` (paste the code in the chat). I will check it, add it to this folder and tick Solved in Notion.
+1. Save `solution.py` in VS Code.
+2. Open Source Control (Ctrl+Shift+G), type a message such as "Solve first program", click **Commit**, then **Sync Changes**.
+3. GitHub checks your answer automatically. Open the **Actions** tab of the repo: a green tick means all tests passed, a red cross shows which check failed.
+4. Tell me in the chat that you pushed. I will review your code, and the model answer is in `model_answer.py`. Try not to open it until your tests pass.
